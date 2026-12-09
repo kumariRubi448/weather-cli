@@ -1,0 +1,5 @@
+.venv/
+weather_report.csv
+__pycache__/
+.idea/
+.env
